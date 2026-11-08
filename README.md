@@ -16,16 +16,16 @@
 <picture>
   <source media="(prefers-color-scheme: dark)"  srcset="./dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./light.svg">
-  <img alt="Shafin Zaman — Full-Stack AI Engineer" src="./dark.svg" width="100%">
+  <img alt="Shafin Zaman — Senior AI Engineer" src="./dark.svg" width="100%">
 </picture>
 
 <br/><br/>
 
-<a href="https://shafinzaman.dev"><img src="https://img.shields.io/badge/Portfolio-shafinzaman.dev-f25c54?style=for-the-badge&labelColor=0f1840&logo=vercel&logoColor=white" alt="Portfolio"></a>
+<a href="https://www.shafinzaman.dev"><img src="https://img.shields.io/badge/Portfolio-shafinzaman.dev-f25c54?style=for-the-badge&labelColor=0f1840&logo=vercel&logoColor=white" alt="Portfolio"></a>
 <a href="https://meetings-na2.hubspot.com/shafin-zaman"><img src="https://img.shields.io/badge/Book_a_discovery_call-2ec4b6?style=for-the-badge&labelColor=0f1840&logo=googlemeet&logoColor=white" alt="Book a call"></a>
 <a href="https://www.shafinzaman.dev/shafin-uz-zaman-resume.pdf"><img src="https://img.shields.io/badge/Résumé-Download-f9a03f?style=for-the-badge&labelColor=0f1840&logo=readthedocs&logoColor=white" alt="Download résumé"></a>
 <br/>
-<a href="https://linkedin.com/in/shafin-zaman"><img src="https://img.shields.io/badge/LinkedIn-shafin--zaman-0A66C2?style=for-the-badge&labelColor=0f1840&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://www.linkedin.com/in/shafin-zaman"><img src="https://img.shields.io/badge/LinkedIn-shafin--zaman-0A66C2?style=for-the-badge&labelColor=0f1840&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="mailto:shafinzaman42@gmail.com"><img src="https://img.shields.io/badge/Email-shafinzaman42-f25c54?style=for-the-badge&labelColor=0f1840&logo=gmail&logoColor=white" alt="Email"></a>
 <img src="https://komarev.com/ghpvc/?username=shafin2&label=Profile%20views&color=0f1840&style=for-the-badge" alt="Profile views">
 
@@ -35,8 +35,8 @@
 
 ### 👋 About
 
-I'm **Shafin Zaman** — a **Full-Stack AI Engineer** in Lahore who ships whole products solo,
-from the first commit to production. I'm drawn to the hard, unglamorous parts: **email
+I'm **Shafin Zaman** (Shafin Uz Zaman), a **Senior AI Engineer** in Lahore. I ship whole products
+end to end, solo or leading a team, from the first commit to production. I'm drawn to the hard, unglamorous parts: **email
 deliverability infrastructure**, the plumbing **AI agents** actually run on, and the
 reliability work that makes a product usable instead of just a demo. **Available for freelance.**
 
@@ -51,7 +51,7 @@ My portfolio itself is an **AI-native site**: an assistant, grounded (RAG) in my
 projects, *drives* the page — and it doubles as an **MCP server** you can add to Claude or
 Cursor to query my work from your own tools.
 
-→ **[shafinzaman.dev](https://shafinzaman.dev)** &nbsp;·&nbsp; `mcp: https://shafinzaman.dev/mcp`
+→ **[shafinzaman.dev](https://www.shafinzaman.dev)** &nbsp;·&nbsp; `mcp: https://www.shafinzaman.dev/mcp`
 
 ### 📊 GitHub
 
